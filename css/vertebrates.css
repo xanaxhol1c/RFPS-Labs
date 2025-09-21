@@ -1,16 +1,15 @@
-/* Секція представників хребетних через Grid */
 section ul {
     list-style: none;
     padding: 0;
     margin: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* адаптивні колонки */
-    gap: 20px; /* проміжок між лотами */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
 }
 
 section ul li {
-    display: grid; /* Grid для внутрішньої структури лоту */
-    grid-template-columns: 150px 1fr; /* картинка + текст */
+    display: grid; 
+    grid-template-columns: 150px 1fr; 
     align-items: center;
     padding: 10px;
     border-top: 3px double #000080;
@@ -52,7 +51,6 @@ section ul li p i {
     margin-top: 5px;
 }
 
-/* Посилання */
 a {
     transition: color 0.3s ease;
 }
