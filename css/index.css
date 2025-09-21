@@ -32,6 +32,10 @@ header > span {
     flex-direction: column;
 }
 
+header img {
+    width: 100px;
+}
+
 header > span h1 {
     margin: 0;
     font-size: 1.8em;
@@ -113,11 +117,11 @@ footer {
     transition: all 0.4s ease;
 }
 
-#table img:hover {
+/* #table img:hover {
     filter: grayscale(80%) sepia(30%) contrast(90%) brightness(95%);
     transform: scale(1.05);
     cursor: pointer;
-}
+} */
 
 
 footer p {
