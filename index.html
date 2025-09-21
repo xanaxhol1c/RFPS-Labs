@@ -8,7 +8,7 @@
 <body>
     <header>
         <a href="index.html">
-            <img src="assets/index/animal_encyclopedia_logo_white.png" alt="Логотип енциклопедії тварин">
+            <img id="animalLogo" src="assets/index/animal_encyclopedia_logo_white.png" alt="Логотип енциклопедії тварин">
         </a>
         <span>
             <h1>Енциклопедія тварин світу</h1>
@@ -183,5 +183,15 @@
         <p tabindex="0">Телефони: +38 (044) 123-45-67, +38 (050) 987-65-43</p>
         <p>&copy; 2025 Енциклопедія тварин світу. Всі права захищено.</p>
     </footer>
+    <script>
+        const animalLogo = document.getElementById("animalLogo")
+
+        animalLogo.addEventListener("mouseover", () => {
+            animalLogo.src = "assets/index/anime_encyclopedia_logo.png";
+        })
+        animalLogo.addEventListener("mouseout", () => {
+            animalLogo.src = "assets/index/animal_encyclopedia_logo_white.png";
+        })
+    </script>
 </body>
 </html>
