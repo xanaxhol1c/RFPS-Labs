@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Хедер */
+header {
+    position: relative;
+    padding-top: 120px; /* щоб текст і меню не перекривалися лого */
+    background-color: #f0f0f0;
+}
+
+header > div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: row;      /* все в рядок */
+    justify-content: flex-start; /* початок зліва */
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    width: 100%;
+    z-index: 10;
+}
+
+header img {
+    width: 100px;
+    height: auto;
+}
+
+/* Текст у хедері */
+header p {
+    margin: 10px 0 0 0;
+}
+
+/* Навігаційне меню */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: darkblue;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orangered;
+}
+
+/* Основний контент */
+#goal {
+    margin: 50px 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+#about {
+    transition: transform 0.3s ease;
+}
+
+#about:hover {
+    transform: translateY(3%);
+}
+
+#goal p::first-line {
+    font-style: italic;
+}
+
+/* Aside */
+aside {
+    float: left;
+    width: 200px;
+    padding: 10px;
+    margin: 20px;
+    border: 1px solid #ccc;
+}
+
+/* Таблиця */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid black;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+footer p:focus {
+    outline: none;
+    transition: background 3s ease;
+    background: linear-gradient(to right, lightgreen, green);
+}

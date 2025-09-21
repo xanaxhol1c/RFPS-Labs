@@ -1,0 +1,72 @@
+/* Секція представників хребетних через Grid */
+section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* адаптивні колонки */
+    gap: 20px; /* проміжок між лотами */
+}
+
+section ul li {
+    display: grid; /* Grid для внутрішньої структури лоту */
+    grid-template-columns: 150px 1fr; /* картинка + текст */
+    align-items: center;
+    padding: 10px;
+    border-top: 3px double #000080;
+    border-left: 3px double #000080;
+    border-right: 3px double #000080;
+    border-bottom: 3px solid #000080;
+    background-color: #f8f9ff;
+    transition: transform 0.3s ease;
+}
+
+section ul li img {
+    width: 150px;
+    height: 88px;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+section ul li img:hover {
+    filter: grayscale(80%) sepia(30%) contrast(90%) brightness(95%);
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+section ul li p {
+    margin: 10px;
+}
+
+section ul li p b {
+    color: #000080;
+}
+
+section ul li p i {
+    font-size: 0.85em;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #555;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Посилання */
+a {
+    transition: color 0.3s ease;
+}
+
+.go-back-btn {
+    padding: 8px 12px;
+    background-color: #001f4d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.go-back-btn, a:visited {
+    color: #FFD700;
+}
+
+
