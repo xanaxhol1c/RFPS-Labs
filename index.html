@@ -18,7 +18,7 @@
         </span>
     </header>
     <nav>
-        <ul style="list-style:none; display:flex; gap:20px; padding:0; margin-top:10px;">
+        <ul>
             <li><a href="vertebrates.html">Хребетні</a></li>
             <li><a href="invertebrates.html">Безхребетні</a></li>
             <li><a href="feedback.html">Зворотній зв’язок</a></li>
@@ -183,15 +183,42 @@
         <p tabindex="0">Телефони: +38 (044) 123-45-67, +38 (050) 987-65-43</p>
         <p>&copy; 2025 Енциклопедія тварин світу. Всі права захищено.</p>
     </footer>
-    <script>
-        const animalLogo = document.getElementById("animalLogo")
 
-        animalLogo.addEventListener("mouseover", () => {
-            animalLogo.src = "assets/index/anime_encyclopedia_logo.png";
-        })
-        animalLogo.addEventListener("mouseout", () => {
-            animalLogo.src = "assets/index/animal_encyclopedia_logo_white.png";
-        })
+    <div class="snow-container"></div>
+
+    <script>
+        const snowContainer = document.querySelector('.snow-container');
+        const title = document.querySelector('header h1');
+
+        const titleFontSize = parseFloat(getComputedStyle(title).fontSize);
+        const minSnowflakeSize = titleFontSize * 2.2; 
+
+        function createSnowflake() {
+            const snowflake = document.createElement('span');
+            snowflake.classList.add('snowflake');
+            snowflake.textContent = '❄️';
+
+            const startY = Math.random() * 100;
+            const endY = startY + (Math.random() * 20 - 10);
+
+            const size = minSnowflakeSize + Math.random() * 10; 
+
+            const duration = 4 + Math.random() * 6;
+
+            snowflake.style.setProperty('--startY', `${startY}vh`);
+            snowflake.style.setProperty('--endY', `${endY}vh`);
+            snowflake.style.fontSize = `${size}px`;
+            snowflake.style.animationDuration = `${duration}s`;
+
+            snowContainer.appendChild(snowflake);
+
+            setTimeout(() => {
+                snowflake.remove();
+            }, duration * 1000);
+        }
+
+        setInterval(createSnowflake, 900);
     </script>
+
 </body>
 </html>

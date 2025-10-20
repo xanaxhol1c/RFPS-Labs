@@ -26,6 +26,22 @@
         </ul>
     </nav>
 
+    <aside id="accordion">
+        <h3>Короткий опис тем</h3>
+        <div class="accordion-item">
+            <button class="accordion-header">Хребетні</button>
+            <div class="accordion-content">
+                <p>Хребетні — підтип хордових, що мають кістковий хребет. Включає риб, амфібій, рептилій, птахів та ссавців.</p>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-header">Безхребетні</button>
+            <div class="accordion-content">
+                <p>Безхребетні не мають хребта і включають комах, молюсків, коралів, павукоподібних та інші групи тварин.</p>
+            </div>
+        </div>
+    </aside>
+
     <main>
         <article>
             <h2>Безхребетні</h2>
@@ -80,5 +96,25 @@
         <p tabindex="0">Телефони: +38 (044) 123-45-67, +38 (050) 987-65-43</p>
         <p>&copy; 2025 Енциклопедія тварин світу. Всі права захищено.</p>
     </footer>
+
+    <script>
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                
+                if(content.classList.contains('open')) {
+                    content.style.maxHeight = null;
+                    content.classList.remove('open');
+                } else {
+                    document.querySelectorAll('.accordion-content').forEach(c => {
+                        c.style.maxHeight = null;
+                        c.classList.remove('open');
+                    });
+                    content.style.maxHeight = content.scrollHeight + "px";
+                    content.classList.add('open');
+                }
+            });
+        });
+    </script>
 </body>
 </html>
